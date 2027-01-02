@@ -38,7 +38,7 @@
 | 🏋️ | **Training app** *(name pending)* | A training log that keeps up with your workout: last week's exact set, a rest timer and honest PRs. | `React Native` `Expo` | 🟠 building |
 | 🧰 | **PM toolkit** | 16 free tools for product people: RICE, ICE, WSJF and MoSCoW, A/B test calculators, NPS, churn, LTV:CAC, an OKR checker, a one-pager builder and more. No sign-up, nothing leaves your browser. | `vanilla JS` | 🟢 shipped |
 | ✦ | **aritxa.dev** | Home for everything I make, in English and Spanish, with a commit map pulled straight from git. | `HTML` `CSS` `JS` | 🟣 going live |
-| 🌙 | **Sleep app** | Apple Watch sleep data turned into small personal experiments. Parked, not killed. | `SwiftUI` `HealthKit` | ⚪ backlog |
+| 🌙 | **Sleep app** | Apple Watch sleep data turned into small personal experiments. | `SwiftUI` `HealthKit` | 🟠 building |
 
 ```ts
 // open-metrics.ts: no rounding up
